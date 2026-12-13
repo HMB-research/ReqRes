@@ -15,7 +15,7 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "Sentry", url: "https://github.com/getsentry/sentry-cocoa", from: "8.41.0"),
-        .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.7.0"),
+        .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.9.5"),
     ],
     targets: [
         .target(
